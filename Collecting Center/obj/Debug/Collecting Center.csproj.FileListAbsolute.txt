@@ -1,0 +1,34 @@
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\bin\Debug\Collecting Center.exe.config
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\bin\Debug\Collecting Center.exe
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\bin\Debug\Collecting Center.pdb
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.AssemblyReference.cache
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Form1.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Properties.Resources.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.GenerateResource.cache
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.CoreCompileInputs.cache
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting Center.exe
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting Center.pdb
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Login.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.menu.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.View.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Delete.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Update.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Register.resources
+C:\Users\Pahasara\source\repos\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.UDelete.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\bin\Debug\Collecting Center.exe.config
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\bin\Debug\Collecting Center.exe
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\bin\Debug\Collecting Center.pdb
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Form1.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Delete.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Login.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.menu.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Properties.Resources.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Register.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.UDelete.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.Update.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting_Center.View.resources
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.GenerateResource.cache
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting Center.exe
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting Center.pdb
+C:\Users\Administrator\Desktop\Collecting Center\Collecting Center\obj\Debug\Collecting Center.csproj.AssemblyReference.cache
